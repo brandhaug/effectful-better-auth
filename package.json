@@ -37,6 +37,8 @@
 		"lint:fix": "oxlint --type-aware --fix",
 		"typecheck": "bun check",
 		"test": "bun test",
+		"test:changed": "bun test --changed",
+		"test:branch": "bun test --changed=origin/master",
 		"format": "oxfmt --write",
 		"format:check": "oxfmt --check",
 		"dead-code": "fallow dead-code --fail-on-regression",
