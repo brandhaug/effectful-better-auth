@@ -73,7 +73,7 @@
 	"catalog": {
 		"@types/node": "24",
 		"better-auth": "1.7.28",
-		"effect": "4.1.6",
+		"effect": "4.1.7",
 		"fallow": "3.49.0",
 		"lint-staged": "17.6.2",
 		"oxfmt": "0.80.0",
