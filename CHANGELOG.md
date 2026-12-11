@@ -1,5 +1,34 @@
 # Changelog
 
+## [1.0.12](https://github.com/brandhaug/effectful-better-auth/compare/effectful-better-auth-v1.0.11...effectful-better-auth-v1.0.12) (2026-12-11)
+
+
+### Miscellaneous
+
+* **deps:** bump all-patch-updates dependencies ([#133](https://github.com/brandhaug/effectful-better-auth/issues/133)) ([14c6f62](https://github.com/brandhaug/effectful-better-auth/commit/14c6f62a2ee67b676b03eb50aafb04ae26e97514))
+* **deps:** bump better-auth from 1.7.27 to 1.7.28 ([#126](https://github.com/brandhaug/effectful-better-auth/issues/126)) ([3f2552c](https://github.com/brandhaug/effectful-better-auth/commit/3f2552c83cef1d6eb32f0037a8535334e59e3edb))
+* **deps:** bump better-auth from 1.7.29 to 1.7.30 ([#142](https://github.com/brandhaug/effectful-better-auth/issues/142)) ([cd99fa3](https://github.com/brandhaug/effectful-better-auth/commit/cd99fa35d8cfeae479ea93e5d264407c07c27610))
+* **deps:** bump effect from 4.1.5 to 4.1.6 ([#129](https://github.com/brandhaug/effectful-better-auth/issues/129)) ([ff6b9d4](https://github.com/brandhaug/effectful-better-auth/commit/ff6b9d4fcf66699fc607041228768fc5eeee43fd))
+* **deps:** bump effect from 4.1.6 to 4.1.7 ([#131](https://github.com/brandhaug/effectful-better-auth/issues/131)) ([8dfd2aa](https://github.com/brandhaug/effectful-better-auth/commit/8dfd2aa240d04e53585fa9de24508cad6a4a2f79))
+* **deps:** bump effect from 4.1.7 to 4.2.0 ([#136](https://github.com/brandhaug/effectful-better-auth/issues/136)) ([4a3285d](https://github.com/brandhaug/effectful-better-auth/commit/4a3285d057097b38614d1a0190db0528caf4bc51))
+* **deps:** bump effect from 4.2.0 to 4.2.1 ([#139](https://github.com/brandhaug/effectful-better-auth/issues/139)) ([db2c42f](https://github.com/brandhaug/effectful-better-auth/commit/db2c42fccce6dd650f1ca8f2cd5348deb43d49d4))
+* **deps:** bump fallow from 3.45.0 to 3.46.0 ([#122](https://github.com/brandhaug/effectful-better-auth/issues/122)) ([950ce19](https://github.com/brandhaug/effectful-better-auth/commit/950ce19a6f8711e1bc1552951c0e297066d9eec4))
+* **deps:** bump fallow from 3.46.0 to 3.47.0 ([#124](https://github.com/brandhaug/effectful-better-auth/issues/124)) ([352404d](https://github.com/brandhaug/effectful-better-auth/commit/352404d1371eb9bc48dab00e5f84432b2793997b))
+* **deps:** bump fallow from 3.47.0 to 3.48.0 ([#127](https://github.com/brandhaug/effectful-better-auth/issues/127)) ([c158056](https://github.com/brandhaug/effectful-better-auth/commit/c158056c306046ad29061f044bdeef8181255089))
+* **deps:** bump fallow from 3.48.0 to 3.49.0 ([#130](https://github.com/brandhaug/effectful-better-auth/issues/130)) ([c1d6d67](https://github.com/brandhaug/effectful-better-auth/commit/c1d6d675def4481042694ddb3759cacc71bd9f1a))
+* **deps:** bump fallow from 3.49.0 to 3.50.0 ([#132](https://github.com/brandhaug/effectful-better-auth/issues/132)) ([55a9320](https://github.com/brandhaug/effectful-better-auth/commit/55a932013eac761cb9bc821b9087e3d01f68c064))
+* **deps:** bump fallow from 3.50.0 to 3.51.0 ([#134](https://github.com/brandhaug/effectful-better-auth/issues/134)) ([fdf9bd2](https://github.com/brandhaug/effectful-better-auth/commit/fdf9bd23ce8e662b10ba0234cbc1ab4195e15fe7))
+* **deps:** bump fallow from 3.51.0 to 3.52.0 ([#137](https://github.com/brandhaug/effectful-better-auth/issues/137)) ([bb31edc](https://github.com/brandhaug/effectful-better-auth/commit/bb31edc701c75970fe9fa28ee0cc74a47027bcea))
+* **deps:** bump fallow from 3.52.0 to 3.53.0 ([#138](https://github.com/brandhaug/effectful-better-auth/issues/138)) ([94f262f](https://github.com/brandhaug/effectful-better-auth/commit/94f262f1dd5781ee327647f42636b445726520fa))
+* **deps:** bump fallow from 3.53.0 to 3.54.0 ([#140](https://github.com/brandhaug/effectful-better-auth/issues/140)) ([ea3d96f](https://github.com/brandhaug/effectful-better-auth/commit/ea3d96f0c18832990dbb483f6e42dcdf6b012bf8))
+* **deps:** bump fallow from 3.54.0 to 3.55.0 ([#144](https://github.com/brandhaug/effectful-better-auth/issues/144)) ([4887a84](https://github.com/brandhaug/effectful-better-auth/commit/4887a8423642b159384c03b431cc6d970fc70750))
+* **deps:** bump lint-staged from 17.6.1 to 17.6.2 ([#121](https://github.com/brandhaug/effectful-better-auth/issues/121)) ([3ae7290](https://github.com/brandhaug/effectful-better-auth/commit/3ae72907663abf8d01e7dc4052a80dfcc6766a29))
+* **deps:** bump lint-staged from 17.6.3 to 17.7.0 ([#141](https://github.com/brandhaug/effectful-better-auth/issues/141)) ([4f36df0](https://github.com/brandhaug/effectful-better-auth/commit/4f36df0b5d7420ab2892737631a834465915cdba))
+* **deps:** bump oxfmt from 0.79.0 to 0.80.0 ([#125](https://github.com/brandhaug/effectful-better-auth/issues/125)) ([743b7c4](https://github.com/brandhaug/effectful-better-auth/commit/743b7c4900fda8917fe03e9717efad8866590dfe))
+* **deps:** bump oxfmt from 0.80.0 to 0.81.0 ([#135](https://github.com/brandhaug/effectful-better-auth/issues/135)) ([42c604b](https://github.com/brandhaug/effectful-better-auth/commit/42c604ba19f0c74f74a82b944404429ca9858a56))
+* **deps:** bump oxfmt from 0.81.0 to 0.82.0 ([#143](https://github.com/brandhaug/effectful-better-auth/issues/143)) ([841020b](https://github.com/brandhaug/effectful-better-auth/commit/841020ba103e21ffe01b26b19610332a78d4630b))
+* **test:** run only affected tests with --changed ([#128](https://github.com/brandhaug/effectful-better-auth/issues/128)) ([1a6b8d4](https://github.com/brandhaug/effectful-better-auth/commit/1a6b8d4be8ded5ce2ae679da035807d29297475a))
+
 ## [1.0.11](https://github.com/brandhaug/effectful-better-auth/compare/effectful-better-auth-v1.0.10...effectful-better-auth-v1.0.11) (2026-11-24)
 
 
