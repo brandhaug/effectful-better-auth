@@ -76,7 +76,7 @@
 		"effect": "4.2.1",
 		"fallow": "3.58.0",
 		"lint-staged": "17.7.0",
-		"oxfmt": "0.82.0",
+		"oxfmt": "0.83.0",
 		"typescript": "7.0.2"
 	}
 }
