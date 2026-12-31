@@ -74,7 +74,7 @@
 		"@types/node": "24",
 		"better-auth": "1.7.32",
 		"effect": "4.2.2",
-		"fallow": "4.0.1",
+		"fallow": "4.1.0",
 		"lint-staged": "17.7.1",
 		"oxfmt": "0.84.0",
 		"typescript": "7.1.2"
