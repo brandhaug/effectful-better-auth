@@ -31,7 +31,7 @@
   "catalog": {
     "@types/node": "24",
     "better-auth": "1.7.32",
-    "effect": "4.2.2",
+    "effect": "4.2.3",
     "fallow": "4.1.0",
     "lint-staged": "17.7.1",
     "oxfmt": "0.85.0",
@@ -224,7 +224,7 @@
 
     "detect-libc": ["detect-libc@2.1.2", "", {}, "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="],
 
-    "effect": ["effect@4.2.2", "", {}, "sha512-iYBilUlMJY+NaRfUTB9XmljxG4Dm/q7NDTo6CP5qocYvB91+3XzcFtJnVxKHqU09HZ509TxPtQegXad6Uqnrpg=="],
+    "effect": ["effect@4.2.3", "", {}, "sha512-2PnV/2Esh4NoB315HaDO9XCQDoSOkIXjfcUXbdLfM+or8GG0qfKZD34Kk15t10nbotUvYfj1dbz2RgvWFs/XiA=="],
 
     "fallow": ["fallow@4.1.0", "", { "dependencies": { "detect-libc": "2.1.2" }, "optionalDependencies": { "@fallow-cli/darwin-arm64": "4.1.0", "@fallow-cli/darwin-x64": "4.1.0", "@fallow-cli/linux-arm64-gnu": "4.1.0", "@fallow-cli/linux-arm64-musl": "4.1.0", "@fallow-cli/linux-x64-gnu": "4.1.0", "@fallow-cli/linux-x64-musl": "4.1.0", "@fallow-cli/win32-arm64-msvc": "4.1.0", "@fallow-cli/win32-x64-msvc": "4.1.0" }, "bin": { "fallow": "bin/fallow", "fallow-lsp": "bin/fallow-lsp", "fallow-mcp": "bin/fallow-mcp" } }, "sha512-1mN7NulAr/FisEt5hfS1oMqEWKGQpGAq3sN+jUztiogiXI9hhE9+EIbJ3GEXI2IzZp8+2EhPAerUFodh/Bt0GA=="],
 
